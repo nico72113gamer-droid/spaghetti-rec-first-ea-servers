@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecNet.ServiceDefaults", "src\RecNet.ServiceDefaults\RecNet.ServiceDefaults.csproj", "{7773AA04-37C6-4E72-98AB-A239ED268ECC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppHost", "src\AppHost\AppHost.csproj", "{F539C6BB-F396-41CC-B275-DF8CC3B8CA2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "src\API\API.csproj", "{CD6E60F3-675A-4F51-8645-9CA6B35C1032}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecNet.Infrastructure", "src\RecNet.Infrastructure\RecNet.Infrastructure.csproj", "{E61153A9-DAD9-4ED3-A8A5-8F619BBE54D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecNet.Domain", "src\RecNet.Domain\RecNet.Domain.csproj", "{4E9D18A6-BC68-49BE-81FE-03B74270485D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecNet.Application", "src\RecNet.Application\RecNet.Application.csproj", "{BF255F63-3A85-4AD4-AB13-1C1C1C1724ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecNet.MigrationService", "src\RecNet.MigrationService\RecNet.MigrationService.csproj", "{2343DEEB-8CBA-4B0A-BE67-3F8F76E6E7C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7773AA04-37C6-4E72-98AB-A239ED268ECC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7773AA04-37C6-4E72-98AB-A239ED268ECC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7773AA04-37C6-4E72-98AB-A239ED268ECC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7773AA04-37C6-4E72-98AB-A239ED268ECC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F539C6BB-F396-41CC-B275-DF8CC3B8CA2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F539C6BB-F396-41CC-B275-DF8CC3B8CA2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F539C6BB-F396-41CC-B275-DF8CC3B8CA2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F539C6BB-F396-41CC-B275-DF8CC3B8CA2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD6E60F3-675A-4F51-8645-9CA6B35C1032}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD6E60F3-675A-4F51-8645-9CA6B35C1032}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD6E60F3-675A-4F51-8645-9CA6B35C1032}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD6E60F3-675A-4F51-8645-9CA6B35C1032}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E61153A9-DAD9-4ED3-A8A5-8F619BBE54D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E61153A9-DAD9-4ED3-A8A5-8F619BBE54D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E61153A9-DAD9-4ED3-A8A5-8F619BBE54D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E61153A9-DAD9-4ED3-A8A5-8F619BBE54D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E9D18A6-BC68-49BE-81FE-03B74270485D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E9D18A6-BC68-49BE-81FE-03B74270485D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E9D18A6-BC68-49BE-81FE-03B74270485D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E9D18A6-BC68-49BE-81FE-03B74270485D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF255F63-3A85-4AD4-AB13-1C1C1C1724ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF255F63-3A85-4AD4-AB13-1C1C1C1724ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF255F63-3A85-4AD4-AB13-1C1C1C1724ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF255F63-3A85-4AD4-AB13-1C1C1C1724ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2343DEEB-8CBA-4B0A-BE67-3F8F76E6E7C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2343DEEB-8CBA-4B0A-BE67-3F8F76E6E7C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2343DEEB-8CBA-4B0A-BE67-3F8F76E6E7C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2343DEEB-8CBA-4B0A-BE67-3F8F76E6E7C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+	EndGlobalSection
+EndGlobal
